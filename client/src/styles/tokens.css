@@ -1,0 +1,98 @@
+/* Design System Tokens — Caffe Design Quizzone Specification */
+:root {
+  --ds-color-text-1: #0000EE;
+  --ds-color-text-2: #000000;
+  --ds-color-background-3: #FFFFFF;
+  --ds-color-background-4: #FF5A62;
+  --ds-color-background-5: #FF9BA0;
+
+  --spring-easing: linear(
+    0,
+    0.0018,
+    0.0069 1.15%,
+    0.026 2.3%,
+    0.0637,
+    0.1135 5.18%,
+    0.2229 7.78%,
+    0.5977 15.84%,
+    0.7014,
+    0.7904,
+    0.8641,
+    0.9228,
+    0.9676 28.8%,
+    1.0032 31.68%,
+    1.0225,
+    1.0352 36.29%,
+    1.0431 38.88%,
+    1.046 42.05%,
+    1.0448 44.35%,
+    1.0407 47.23%,
+    1.0118 61.63%,
+    1.0025 69.41%,
+    0.9981 80.35%,
+    0.9992 99.94%
+  );
+
+  --colors-grey-50: #e6dfe2;
+  --colors-grey-75: #cac1c5;
+  --colors-grey-100: #ada5a9;
+  --colors-grey-200: #91888c;
+  --colors-grey-300: #756d71;
+  --colors-grey-400: #595054;
+  --colors-grey-500: #3c3337;
+  --colors-grey-600: #1e181b;
+
+  --border-radius-x-small: 5px;
+  --border-radius-small: 10px;
+  --border-radius-medium: 20px;
+  --border-radius-round: 100px;
+
+  --colors-white: #ffffff;
+  --colors-black: #000000;
+  --colors-red: #ff5a62;
+  --colors-red-800: #d30f0f;
+  --colors-green: #74b81f;
+  --colors-green-surface: #eef8df;
+  --colors-yellow: #ffcd4d;
+  --colors-yellow-surface: #fff7dc;
+  --colors-pink: #ffb2d1;
+  --colors-pink-100: #d76292;
+  --colors-pink-200: #f9a2c4;
+  --colors-blue: #40f;
+  --colors-blue-400: #4a36ff;
+  --colors-blue-600: #3600cb;
+  --colors-blue-700: #260091;
+  --colors-blue-800: #160051;
+
+  --ds-font-family-1: "Inter", system-ui, -apple-system, sans-serif;
+  --ds-font-family-2: "GT Haptik", "Space Grotesk", "Inter", sans-serif;
+  --ds-font-family-3: "GT Haptik", "Space Grotesk", sans-serif;
+
+  --ds-space-1: 3px;
+  --ds-space-2: 6px;
+  --ds-space-3: 8px;
+  --ds-space-4: 9px;
+  --ds-space-5: 10px;
+  --ds-space-6: 15px;
+  --ds-space-7: 20px;
+  --ds-space-8: 24px;
+  --ds-space-9: 25px;
+  --ds-space-10: 30px;
+  --ds-space-11: 40px;
+  --ds-space-12: 80px;
+
+  --ds-radius-1: 9px;
+  --ds-radius-2: 70px;
+  --ds-radius-3: 20px;
+  --ds-radius-4: 30px;
+  --ds-radius-5: 21px;
+  --ds-radius-6: 50px;
+
+  --ds-shadow-1: rgb(255, 90, 98) 0px 0px 0px 3px inset, rgb(0, 0, 0) 0px 0px 0px 6px inset;
+  --ds-shadow-2: rgb(0, 0, 0) 0px 0px 0px 3px;
+
+  --ds-ease-1: var(--spring-easing);
+  --ds-ease-2: linear;
+
+  --grid-size: 40px;
+}
