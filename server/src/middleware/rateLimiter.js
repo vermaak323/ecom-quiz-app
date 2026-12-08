@@ -1,11 +1,23 @@
 const rateLimit = require('express-rate-limit');
 
+function resolveClientIp(req) {
+  const nfIp = req.get('x-nf-client-connection-ip');
+  if (nfIp) return nfIp.trim();
+
+  const forwarded = req.get('x-forwarded-for');
+  if (forwarded) return forwarded.split(',')[0].trim();
+
+  return req.ip || 'unknown';
+}
+
 function createLimiter({ windowMs, max, message }) {
   return rateLimit({
     windowMs,
     max,
     standardHeaders: true,
     legacyHeaders: false,
+    keyGenerator: resolveClientIp,
+    validate: { ip: false, xForwardedForHeader: false },
     handler: (req, res) => {
       res.status(429).json({
         success: false,
